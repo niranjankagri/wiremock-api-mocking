@@ -19,8 +19,8 @@
     <properties>
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <jackson.version>2.23.0</jackson.version>
-        <wiremock.version>3.13.2</wiremock.version>
+        <jackson.version>2.23.1</jackson.version>
+        <wiremock.version>3.13.3</wiremock.version>
         <junit.version>6.1.3</junit.version>
         <assertj.version>3.27.7</assertj.version>
     </properties>
@@ -75,7 +75,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
-                <version>3.6.1</version>
+                <version>3.7.0</version>
             </plugin>
             <!-- Coverage for SonarQube: records during the tests, writes target/site/jacoco/jacoco.xml. -->
             <plugin>
